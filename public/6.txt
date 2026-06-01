@@ -1,0 +1,11 @@
+0 1
+a b c d e f g h i j
+a b 4
+b c 9
+c f 6
+c d 8
+d e 11
+f g 3
+g j 13
+h i 12
+i j 8

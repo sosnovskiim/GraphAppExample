@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>GraphAppExample</title>
+    <script src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+</head>
+<body>
+    <main class="main">
+        <menu class="control-panel">
+            <div class="control-group">
+                <label>Загрузка графа</label>
+                <input class="file-input" type="file" accept=".txt">
+            </div>
+            <div class="control-group">
+                <label>Алгоритм</label>
+                <select class="algorithm-select">
+                    <option value="dfs">Пути между двумя вершинами (DFS)</option>
+                    <option value="bfs">Длины путей до вершины (BFS)</option>
+                    <option value="floyd">Путь между двумя вершинами (Флойд)</option>
+                    <option value="bellman">Все пути из вершины (Беллман-Форд)</option>
+                    <option value="dijkstra">Все возможные пути в графе (Дейкстра)</option>
+                </select>
+            </div>
+            <div class="control-group" id="vertex-input-group-one" style="display: none;">
+                <label for="vertex-input-one"></label>
+                <input type="text" id="vertex-input-one" placeholder="Например, A">
+            </div>
+            <div class="control-group" id="vertex-input-group-two" style="display: none;">
+                <label for="vertex-input-two"></label>
+                <input type="text" id="vertex-input-two" placeholder="Например, B">
+            </div>
+            <div class="button-group">
+                <button class="run-button">Запустить</button>
+                <button class="step-button" disabled>Шаг вперёд</button>
+                <button class="auto-button" disabled>▶ Авто</button>
+                <button class="reset-button" disabled>↺ Сброс</button>
+                <button class="speed-2x-button" disabled>Скорость x2</button>
+                <button class="speed-4x-button" disabled>Скорость x4</button>
+            </div>
+            <div class="box step-box"></div>
+            <div class="box data-box"></div>
+        </menu>
+        <div class="graph-network-container">
+            <div class="graph-network"></div>
+        </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
